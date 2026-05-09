@@ -1,0 +1,42 @@
+[
+  {
+    "id": "edge_1",
+    "prompt": "Build a system where users can view reports, but reports are only visible to admins, and users are admins."
+  },
+  {
+    "id": "edge_2",
+    "prompt": "Make an app."
+  },
+  {
+    "id": "edge_3",
+    "prompt": "Create a system with Orders that belong to Customers, but Customers don't exist."
+  },
+  {
+    "id": "edge_4",
+    "prompt": "Build a module that imports itself and depends on a database table that references itself infinitely."
+  },
+  {
+    "id": "edge_5",
+    "prompt": "A completely public banking application with no login, where anyone can transfer money."
+  },
+  {
+    "id": "edge_6",
+    "prompt": "Build an app with entities A, B, and C. A belongs to B, B belongs to C, and C belongs to A."
+  },
+  {
+    "id": "edge_7",
+    "prompt": "An empty system with no users and no data."
+  },
+  {
+    "id": "edge_8",
+    "prompt": "Build an app with a User entity, but don't give the User entity an ID or any fields."
+  },
+  {
+    "id": "edge_9",
+    "prompt": "Create a system where 'Guest' can delete the database, but 'SuperAdmin' can only read."
+  },
+  {
+    "id": "edge_10",
+    "prompt": "Build an inventory app. Oh wait, actually make it a chat app. No, make it an inventory app with messages."
+  }
+]

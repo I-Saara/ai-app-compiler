@@ -1,0 +1,342 @@
+[
+  {
+    "prompt_id": "std_1",
+    "dataset": "standard",
+    "success": true,
+    "failure_category": null,
+    "total_latency_ms": 1,
+    "repair_attempts": 0,
+    "metrics": {
+      "IntentExtractionStage": 0.11,
+      "SystemDesignStage": 0.55,
+      "DBGeneratorStage": 0.13,
+      "APIGeneratorStage": 0.12,
+      "UIGeneratorStage": 0.1
+    },
+    "validation_errors": [],
+    "repair_history": []
+  },
+  {
+    "prompt_id": "std_2",
+    "dataset": "standard",
+    "success": true,
+    "failure_category": null,
+    "total_latency_ms": 0,
+    "repair_attempts": 0,
+    "metrics": {
+      "IntentExtractionStage": 0.06,
+      "SystemDesignStage": 0.3,
+      "DBGeneratorStage": 0.1,
+      "APIGeneratorStage": 0.09,
+      "UIGeneratorStage": 0.08
+    },
+    "validation_errors": [],
+    "repair_history": []
+  },
+  {
+    "prompt_id": "std_3",
+    "dataset": "standard",
+    "success": true,
+    "failure_category": null,
+    "total_latency_ms": 0,
+    "repair_attempts": 0,
+    "metrics": {
+      "IntentExtractionStage": 0.06,
+      "SystemDesignStage": 0.19,
+      "DBGeneratorStage": 0.09,
+      "APIGeneratorStage": 0.09,
+      "UIGeneratorStage": 0.08
+    },
+    "validation_errors": [],
+    "repair_history": []
+  },
+  {
+    "prompt_id": "std_4",
+    "dataset": "standard",
+    "success": true,
+    "failure_category": null,
+    "total_latency_ms": 0,
+    "repair_attempts": 0,
+    "metrics": {
+      "IntentExtractionStage": 0.06,
+      "SystemDesignStage": 0.18,
+      "DBGeneratorStage": 0.09,
+      "APIGeneratorStage": 0.09,
+      "UIGeneratorStage": 0.08
+    },
+    "validation_errors": [],
+    "repair_history": []
+  },
+  {
+    "prompt_id": "std_5",
+    "dataset": "standard",
+    "success": true,
+    "failure_category": null,
+    "total_latency_ms": 0,
+    "repair_attempts": 0,
+    "metrics": {
+      "IntentExtractionStage": 0.06,
+      "SystemDesignStage": 0.18,
+      "DBGeneratorStage": 0.09,
+      "APIGeneratorStage": 0.09,
+      "UIGeneratorStage": 0.08
+    },
+    "validation_errors": [],
+    "repair_history": []
+  },
+  {
+    "prompt_id": "std_6",
+    "dataset": "standard",
+    "success": true,
+    "failure_category": null,
+    "total_latency_ms": 0,
+    "repair_attempts": 0,
+    "metrics": {
+      "IntentExtractionStage": 0.06,
+      "SystemDesignStage": 0.17,
+      "DBGeneratorStage": 0.09,
+      "APIGeneratorStage": 0.09,
+      "UIGeneratorStage": 0.08
+    },
+    "validation_errors": [],
+    "repair_history": []
+  },
+  {
+    "prompt_id": "std_7",
+    "dataset": "standard",
+    "success": true,
+    "failure_category": null,
+    "total_latency_ms": 0,
+    "repair_attempts": 0,
+    "metrics": {
+      "IntentExtractionStage": 0.06,
+      "SystemDesignStage": 0.17,
+      "DBGeneratorStage": 0.09,
+      "APIGeneratorStage": 0.08,
+      "UIGeneratorStage": 0.08
+    },
+    "validation_errors": [],
+    "repair_history": []
+  },
+  {
+    "prompt_id": "std_8",
+    "dataset": "standard",
+    "success": true,
+    "failure_category": null,
+    "total_latency_ms": 0,
+    "repair_attempts": 0,
+    "metrics": {
+      "IntentExtractionStage": 0.06,
+      "SystemDesignStage": 0.18,
+      "DBGeneratorStage": 0.1,
+      "APIGeneratorStage": 0.09,
+      "UIGeneratorStage": 0.08
+    },
+    "validation_errors": [],
+    "repair_history": []
+  },
+  {
+    "prompt_id": "std_9",
+    "dataset": "standard",
+    "success": true,
+    "failure_category": null,
+    "total_latency_ms": 0,
+    "repair_attempts": 0,
+    "metrics": {
+      "IntentExtractionStage": 0.06,
+      "SystemDesignStage": 0.17,
+      "DBGeneratorStage": 0.09,
+      "APIGeneratorStage": 0.09,
+      "UIGeneratorStage": 0.16
+    },
+    "validation_errors": [],
+    "repair_history": []
+  },
+  {
+    "prompt_id": "std_10",
+    "dataset": "standard",
+    "success": true,
+    "failure_category": null,
+    "total_latency_ms": 1,
+    "repair_attempts": 0,
+    "metrics": {
+      "IntentExtractionStage": 0.11,
+      "SystemDesignStage": 0.59,
+      "DBGeneratorStage": 0.12,
+      "APIGeneratorStage": 0.1,
+      "UIGeneratorStage": 0.09
+    },
+    "validation_errors": [],
+    "repair_history": []
+  },
+  {
+    "prompt_id": "edge_1",
+    "dataset": "edge_case",
+    "success": true,
+    "failure_category": null,
+    "total_latency_ms": 0,
+    "repair_attempts": 0,
+    "metrics": {
+      "IntentExtractionStage": 0.06,
+      "SystemDesignStage": 0.19,
+      "DBGeneratorStage": 0.1,
+      "APIGeneratorStage": 0.09,
+      "UIGeneratorStage": 0.17
+    },
+    "validation_errors": [],
+    "repair_history": []
+  },
+  {
+    "prompt_id": "edge_2",
+    "dataset": "edge_case",
+    "success": true,
+    "failure_category": null,
+    "total_latency_ms": 0,
+    "repair_attempts": 0,
+    "metrics": {
+      "IntentExtractionStage": 0.07,
+      "SystemDesignStage": 0.23,
+      "DBGeneratorStage": 0.1,
+      "APIGeneratorStage": 0.1,
+      "UIGeneratorStage": 0.11
+    },
+    "validation_errors": [],
+    "repair_history": []
+  },
+  {
+    "prompt_id": "edge_3",
+    "dataset": "edge_case",
+    "success": true,
+    "failure_category": null,
+    "total_latency_ms": 0,
+    "repair_attempts": 0,
+    "metrics": {
+      "IntentExtractionStage": 0.06,
+      "SystemDesignStage": 0.18,
+      "DBGeneratorStage": 0.09,
+      "APIGeneratorStage": 0.09,
+      "UIGeneratorStage": 0.1
+    },
+    "validation_errors": [],
+    "repair_history": []
+  },
+  {
+    "prompt_id": "edge_4",
+    "dataset": "edge_case",
+    "success": true,
+    "failure_category": null,
+    "total_latency_ms": 0,
+    "repair_attempts": 0,
+    "metrics": {
+      "IntentExtractionStage": 0.06,
+      "SystemDesignStage": 0.26,
+      "DBGeneratorStage": 0.1,
+      "APIGeneratorStage": 0.09,
+      "UIGeneratorStage": 0.08
+    },
+    "validation_errors": [],
+    "repair_history": []
+  },
+  {
+    "prompt_id": "edge_5",
+    "dataset": "edge_case",
+    "success": true,
+    "failure_category": null,
+    "total_latency_ms": 0,
+    "repair_attempts": 0,
+    "metrics": {
+      "IntentExtractionStage": 0.06,
+      "SystemDesignStage": 0.18,
+      "DBGeneratorStage": 0.13,
+      "APIGeneratorStage": 0.09,
+      "UIGeneratorStage": 0.13
+    },
+    "validation_errors": [],
+    "repair_history": []
+  },
+  {
+    "prompt_id": "edge_6",
+    "dataset": "edge_case",
+    "success": true,
+    "failure_category": null,
+    "total_latency_ms": 0,
+    "repair_attempts": 0,
+    "metrics": {
+      "IntentExtractionStage": 0.08,
+      "SystemDesignStage": 0.19,
+      "DBGeneratorStage": 0.1,
+      "APIGeneratorStage": 0.09,
+      "UIGeneratorStage": 0.09
+    },
+    "validation_errors": [],
+    "repair_history": []
+  },
+  {
+    "prompt_id": "edge_7",
+    "dataset": "edge_case",
+    "success": true,
+    "failure_category": null,
+    "total_latency_ms": 0,
+    "repair_attempts": 0,
+    "metrics": {
+      "IntentExtractionStage": 0.06,
+      "SystemDesignStage": 0.18,
+      "DBGeneratorStage": 0.09,
+      "APIGeneratorStage": 0.09,
+      "UIGeneratorStage": 0.1
+    },
+    "validation_errors": [],
+    "repair_history": []
+  },
+  {
+    "prompt_id": "edge_8",
+    "dataset": "edge_case",
+    "success": true,
+    "failure_category": null,
+    "total_latency_ms": 0,
+    "repair_attempts": 0,
+    "metrics": {
+      "IntentExtractionStage": 0.06,
+      "SystemDesignStage": 0.18,
+      "DBGeneratorStage": 0.09,
+      "APIGeneratorStage": 0.09,
+      "UIGeneratorStage": 0.08
+    },
+    "validation_errors": [],
+    "repair_history": []
+  },
+  {
+    "prompt_id": "edge_9",
+    "dataset": "edge_case",
+    "success": true,
+    "failure_category": null,
+    "total_latency_ms": 0,
+    "repair_attempts": 0,
+    "metrics": {
+      "IntentExtractionStage": 0.09,
+      "SystemDesignStage": 0.18,
+      "DBGeneratorStage": 0.1,
+      "APIGeneratorStage": 0.13,
+      "UIGeneratorStage": 0.1
+    },
+    "validation_errors": [],
+    "repair_history": []
+  },
+  {
+    "prompt_id": "edge_10",
+    "dataset": "edge_case",
+    "success": true,
+    "failure_category": null,
+    "total_latency_ms": 0,
+    "repair_attempts": 0,
+    "metrics": {
+      "IntentExtractionStage": 0.06,
+      "SystemDesignStage": 0.18,
+      "DBGeneratorStage": 0.1,
+      "APIGeneratorStage": 0.1,
+      "UIGeneratorStage": 0.09
+    },
+    "validation_errors": [],
+    "repair_history": []
+  }
+]

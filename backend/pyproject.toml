@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-app-compiler"
+version = "0.1.0"
+description = "Deterministic software compiler from natural language to full-stack configuration."
+authors = [{name = "Saara"}]
+dependencies = [
+    "fastapi>=0.104.1",
+    "uvicorn>=0.24.0",
+    "pydantic>=2.5.2",
+    "sqlalchemy>=2.0.23",
+    "networkx>=3.2.1",
+    "httpx>=0.25.2",
+    "google-genai>=1.0.0",
+    "tenacity>=8.2.3",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

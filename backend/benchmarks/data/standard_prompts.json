@@ -1,0 +1,42 @@
+[
+  {
+    "id": "std_1",
+    "prompt": "Build a CRM application with users, contacts, deals, and activities."
+  },
+  {
+    "id": "std_2",
+    "prompt": "Create an E-commerce platform with products, categories, shopping carts, and orders."
+  },
+  {
+    "id": "std_3",
+    "prompt": "Design an HR management system with employees, departments, leave requests, and payroll."
+  },
+  {
+    "id": "std_4",
+    "prompt": "Build a Hospital Patient Management System with doctors, patients, appointments, and medical records."
+  },
+  {
+    "id": "std_5",
+    "prompt": "Create a SaaS analytics dashboard tracking tenants, subscriptions, daily metrics, and billing events."
+  },
+  {
+    "id": "std_6",
+    "prompt": "Develop a real estate listing app with properties, agents, open houses, and client inquiries."
+  },
+  {
+    "id": "std_7",
+    "prompt": "Build a library management system with books, authors, members, and borrowing transactions."
+  },
+  {
+    "id": "std_8",
+    "prompt": "Create a fitness tracking app with workouts, exercises, user profiles, and nutrition logs."
+  },
+  {
+    "id": "std_9",
+    "prompt": "Design an online learning platform with courses, instructors, students, and quiz results."
+  },
+  {
+    "id": "std_10",
+    "prompt": "Build a restaurant reservation system with tables, reservations, customers, and menu items."
+  }
+]

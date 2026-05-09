@@ -1,0 +1,53 @@
+{
+  "files": {
+    "backend/app/models.py": {
+      "path": "backend/app/models.py",
+      "content": "from sqlalchemy import Column, Integer, String, Float, Boolean, DateTime, ForeignKey\nfrom sqlalchemy.orm import declarative_base\n\nBase = declarative_base()\n\nclass User(Base):\n    __tablename__ = 'user'\n    id = Column(Integer, primary_key=True, nullable=False)\n    email = Column(String, unique=True, nullable=False)\n",
+      "hash": "61fad742598c93f26bd73c9339a37d314a687024af67f0d313bdc2f7cf3ab275",
+      "generated_by": "BackendExporter"
+    },
+    "backend/app/schemas.py": {
+      "path": "backend/app/schemas.py",
+      "content": "from pydantic import BaseModel\nfrom typing import Optional, List\n\nclass CreateUserRequest(BaseModel):\n    email: str\n\nclass CreateUserResponse(BaseModel):\n    id: int\n",
+      "hash": "56078cf48851d7f0fce4cfefe3bc92c7fec8f519752f4aa5b906e9942493bc87",
+      "generated_by": "BackendExporter"
+    },
+    "backend/app/api.py": {
+      "path": "backend/app/api.py",
+      "content": "from fastapi import APIRouter, Depends, HTTPException\nfrom . import schemas, models\n\nrouter = APIRouter()\n\n@router.post('/users', response_model=CreateUserResponse)\ndef create_user(payload: schemas.CreateUserRequest):\n    # TODO: Implement create logic for User\n    pass\n",
+      "hash": "b51ca768b2207cc558da3b85b662060573ae4c6cae4314788fba695ccb3f4279",
+      "generated_by": "BackendExporter"
+    },
+    "backend/main.py": {
+      "path": "backend/main.py",
+      "content": "from fastapi import FastAPI\nfrom app.api import router\n\napp = FastAPI(title='Generated API')\napp.include_router(router)\n\n@app.get('/health')\ndef health_check():\n    return {'status': 'ok'}\n",
+      "hash": "8ed95d54790c89a0241b88e95e90d6b36691e1fe186bdae795f171b47dd5d829",
+      "generated_by": "BackendExporter"
+    },
+    "backend/requirements.txt": {
+      "path": "backend/requirements.txt",
+      "content": "fastapi\nuvicorn\nsqlalchemy\npydantic\n",
+      "hash": "e206970b1c88dd998c04cec34ea7b9f99888855eb59a2d36485a77e834241f1e",
+      "generated_by": "BackendExporter"
+    },
+    "frontend/package.json": {
+      "path": "frontend/package.json",
+      "content": "{\"name\": \"generated-ui\", \"version\": \"1.0.0\", \"dependencies\": {\"react\": \"^18.2.0\", \"react-dom\": \"^18.2.0\"}}",
+      "hash": "aca78da3427256c38b7f52cb1aed65512b1a7e44eadb01625ef22bb89147284d",
+      "generated_by": "FrontendExporter"
+    },
+    "frontend/src/components/RegistrationForm.tsx": {
+      "path": "frontend/src/components/RegistrationForm.tsx",
+      "content": "import React from 'react';\n\nexport default function RegistrationForm() {\n  return (\n    <form className='p-4 border rounded'>\n      <h2>RegistrationForm</h2>\n      <div className='my-2'>\n        <label>Email Address</label>\n        <input type='email' name='email' required className='border p-1 w-full'/>\n      </div>\n      <button type='submit' className='bg-blue-500 text-white p-2 rounded'>Submit</button>\n    </form>\n  );\n}",
+      "hash": "998df324d47416ac183db3822ac6121ed9cac2cb13242d1e5f78d9532df88cf1",
+      "generated_by": "FrontendExporter"
+    },
+    "frontend/src/pages/Signup.tsx": {
+      "path": "frontend/src/pages/Signup.tsx",
+      "content": "import React from 'react';\nimport RegistrationForm from '../components/RegistrationForm';\n\nexport default function SignupPage() {\n  return (\n    <div className='container mx-auto p-4'>\n      <h1 className='text-2xl font-bold mb-4'>Create Account</h1>\n      <RegistrationForm />\n    </div>\n  );\n}",
+      "hash": "167c85425eac4bae5752ffce102dd20c6e22228c5f32c3d14a078d061d2b195b",
+      "generated_by": "FrontendExporter"
+    }
+  },
+  "version": "1.0.0"
+}

@@ -1,0 +1,77 @@
+{
+  "files": {
+    "backend/app/models.py": {
+      "path": "backend/app/models.py",
+      "content": "from sqlalchemy import Column, Integer, String, Float, Boolean, DateTime, ForeignKey\nfrom sqlalchemy.orm import declarative_base\n\nBase = declarative_base()\n\nclass Doctor(Base):\n    __tablename__ = 'doctor'\n    id = Column(Integer, primary_key=True, index=True, unique=True, nullable=False)\n    name = Column(String, nullable=False)\n\nclass Patient(Base):\n    __tablename__ = 'patient'\n    id = Column(Integer, primary_key=True, index=True, unique=True, nullable=False)\n    name = Column(String, nullable=False)\n\nclass Appointment(Base):\n    __tablename__ = 'appointment'\n    id = Column(Integer, primary_key=True, index=True, unique=True, nullable=False)\n    doctor_id = Column(Integer, ForeignKey('doctor.id'), index=True, nullable=False)\n    patient_id = Column(Integer, ForeignKey('patient.id'), index=True, nullable=False)\n\nclass MedicalRecord(Base):\n    __tablename__ = 'medicalrecord'\n    id = Column(Integer, primary_key=True, index=True, unique=True, nullable=False)\n    patient_id = Column(Integer, ForeignKey('patient.id'), index=True, nullable=False)\n",
+      "hash": "c94b86da98ac194cb8a924ff828e5c9d9506b45862d24ee2827599e38cec811f",
+      "generated_by": "BackendExporter"
+    },
+    "backend/app/schemas.py": {
+      "path": "backend/app/schemas.py",
+      "content": "from pydantic import BaseModel\nfrom typing import Optional, List\n\nclass GetDoctorsResponse(BaseModel):\n    name: str\n\nclass GetPatientsResponse(BaseModel):\n    name: str\n\nclass CreateAppointmentRequest(BaseModel):\n    doctor_id: int\n    patient_id: int\n\nclass CreateAppointmentResponse(BaseModel):\n    id: int\n",
+      "hash": "2b7235d7ab6804becd5b4aeab2392d3bd442d6e10818212b8cca4bfb1b632072",
+      "generated_by": "BackendExporter"
+    },
+    "backend/app/api.py": {
+      "path": "backend/app/api.py",
+      "content": "from fastapi import APIRouter, Depends, HTTPException\nfrom . import schemas, models\n\nrouter = APIRouter()\n\n@router.get('/doctors', response_model=schemas.GetDoctorsResponse)\ndef get_doctors():\n    # TODO: Implement list logic for Doctor\n    pass\n\n@router.get('/patients', response_model=schemas.GetPatientsResponse)\ndef get_patients():\n    # TODO: Implement list logic for Patient\n    pass\n\n@router.post('/appointments', response_model=schemas.CreateAppointmentResponse)\ndef create_appointment(payload: schemas.CreateAppointmentRequest):\n    # TODO: Implement create logic for Appointment\n    pass\n",
+      "hash": "bc0a8fddd4f132687b8ed6bd25d2a4374f9c00a8ed516c3485b79b4d841e8673",
+      "generated_by": "BackendExporter"
+    },
+    "backend/main.py": {
+      "path": "backend/main.py",
+      "content": "from fastapi import FastAPI\nfrom app.api import router\n\napp = FastAPI(title='Generated API')\napp.include_router(router)\n\n@app.get('/health')\ndef health_check():\n    return {'status': 'ok'}\n",
+      "hash": "8ed95d54790c89a0241b88e95e90d6b36691e1fe186bdae795f171b47dd5d829",
+      "generated_by": "BackendExporter"
+    },
+    "backend/requirements.txt": {
+      "path": "backend/requirements.txt",
+      "content": "fastapi\nuvicorn\nsqlalchemy\npydantic\n",
+      "hash": "e206970b1c88dd998c04cec34ea7b9f99888855eb59a2d36485a77e834241f1e",
+      "generated_by": "BackendExporter"
+    },
+    "frontend/package.json": {
+      "path": "frontend/package.json",
+      "content": "{\"name\": \"generated-ui\", \"version\": \"1.0.0\", \"dependencies\": {\"react\": \"^18.2.0\", \"react-dom\": \"^18.2.0\"}}",
+      "hash": "aca78da3427256c38b7f52cb1aed65512b1a7e44eadb01625ef22bb89147284d",
+      "generated_by": "FrontendExporter"
+    },
+    "frontend/src/components/DoctorTable.tsx": {
+      "path": "frontend/src/components/DoctorTable.tsx",
+      "content": "import React from 'react';\n\nexport default function DoctorTable() {\n  return (\n    <div className='p-4 border rounded'>\n      <h2>DoctorTable (Table)</h2>\n    </div>\n  );\n}",
+      "hash": "91800f02d6c56c35c0692b823e7eb121e49dc496fa3a96229785d7577dcaa6fc",
+      "generated_by": "FrontendExporter"
+    },
+    "frontend/src/components/PatientTable.tsx": {
+      "path": "frontend/src/components/PatientTable.tsx",
+      "content": "import React from 'react';\n\nexport default function PatientTable() {\n  return (\n    <div className='p-4 border rounded'>\n      <h2>PatientTable (Table)</h2>\n    </div>\n  );\n}",
+      "hash": "57136b03daa3b26d4faa7b523bbda5c995bb2906639b77f00e5b14b94fa3c0ef",
+      "generated_by": "FrontendExporter"
+    },
+    "frontend/src/components/AppointmentForm.tsx": {
+      "path": "frontend/src/components/AppointmentForm.tsx",
+      "content": "import React from 'react';\n\nexport default function AppointmentForm() {\n  return (\n    <form className='p-4 border rounded'>\n      <h2>AppointmentForm</h2>\n      <div className='my-2'>\n        <label>Doctor ID</label>\n        <input type='number' name='doctor_id' required className='border p-1 w-full'/>\n      </div>\n      <div className='my-2'>\n        <label>Patient ID</label>\n        <input type='number' name='patient_id' required className='border p-1 w-full'/>\n      </div>\n      <button type='submit' className='bg-blue-500 text-white p-2 rounded'>Submit</button>\n    </form>\n  );\n}",
+      "hash": "19d815b559e1082df88ba6262501e9f79cb715439848a331152550bd16884dc6",
+      "generated_by": "FrontendExporter"
+    },
+    "frontend/src/pages/Dashboard.tsx": {
+      "path": "frontend/src/pages/Dashboard.tsx",
+      "content": "import React from 'react';\nimport DoctorTable from '../components/DoctorTable';\n\nexport default function DashboardPage() {\n  return (\n    <div className='container mx-auto p-4'>\n      <h1 className='text-2xl font-bold mb-4'>Admin Dashboard</h1>\n      <DoctorTable />\n    </div>\n  );\n}",
+      "hash": "d16733caeaaa4e525a9980d1a942d0a3ee38e444fa8b4bfb614e1140536436c1",
+      "generated_by": "FrontendExporter"
+    },
+    "frontend/src/pages/Patients.tsx": {
+      "path": "frontend/src/pages/Patients.tsx",
+      "content": "import React from 'react';\nimport PatientTable from '../components/PatientTable';\n\nexport default function PatientsPage() {\n  return (\n    <div className='container mx-auto p-4'>\n      <h1 className='text-2xl font-bold mb-4'>Patients List</h1>\n      <PatientTable />\n    </div>\n  );\n}",
+      "hash": "3f295cd416e819c7dadd2821c984bc47482e5b263e4704db38685e931be56a51",
+      "generated_by": "FrontendExporter"
+    },
+    "frontend/src/pages/Book.tsx": {
+      "path": "frontend/src/pages/Book.tsx",
+      "content": "import React from 'react';\nimport AppointmentForm from '../components/AppointmentForm';\n\nexport default function BookPage() {\n  return (\n    <div className='container mx-auto p-4'>\n      <h1 className='text-2xl font-bold mb-4'>Book Appointment</h1>\n      <AppointmentForm />\n    </div>\n  );\n}",
+      "hash": "2dd9549a64254d4cece0171ee58544ca78b672e67d4f4a610c8213116aa28336",
+      "generated_by": "FrontendExporter"
+    }
+  },
+  "version": "1.0.0"
+}

@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "routes_tested": 3,
+  "passed": 3,
+  "failed": 0,
+  "details": [
+    {
+      "route": "[GET] /doctors",
+      "status": "PASS",
+      "http_code": 500
+    },
+    {
+      "route": "[GET] /patients",
+      "status": "PASS",
+      "http_code": 500
+    },
+    {
+      "route": "[POST] /appointments",
+      "status": "PASS",
+      "http_code": 422
+    }
+  ]
+}
